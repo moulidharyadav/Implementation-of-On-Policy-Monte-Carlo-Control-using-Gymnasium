@@ -320,10 +320,6 @@ def print_policy(policy):
 
     policy_grid = np.array([action_symbols[action] for action in policy]).reshape(4, 4)
 
-    print("Name: VENKATANATHAN P R")
-
-    print("Register Number: 212223240173")
-
     print("\nLearned Policy:")
 
     print(policy_grid)
@@ -383,27 +379,27 @@ env.close()
 
 ### Final Q-table-1:
 
-<img width="571" height="323" alt="image" src="https://github.com/user-attachments/assets/aa45fe35-3040-4a7d-a4ff-e86accb78947" />
+<img width="1069" height="1008" alt="image" src="https://github.com/user-attachments/assets/b03d90a1-493c-4c7f-9cd8-6efed33f544b" />
 
 
 ### Estimated State-Value Function
 
-<img width="430" height="144" alt="image" src="https://github.com/user-attachments/assets/81f5ff00-fd64-4292-a699-3b07415b8094" />
+<img width="468" height="227" alt="image" src="https://github.com/user-attachments/assets/4c569a88-b63e-4657-a829-624c8e174728" />
 
 
 ### Learned Policy
 
-<img width="595" height="112" alt="image" src="https://github.com/user-attachments/assets/7bd7f6c8-0105-4feb-8671-bb35652a650b" />
+<img width="452" height="175" alt="image" src="https://github.com/user-attachments/assets/0842f832-db3b-4dbe-865c-952c07c8ea54" />
 
 
 ### Average Reward
 
-<img width="712" height="44" alt="image" src="https://github.com/user-attachments/assets/69c7472c-9627-4fc3-8a94-ec823f782731" />
+<img width="532" height="37" alt="image" src="https://github.com/user-attachments/assets/239902d4-9e9c-4dd0-a0bd-e2512f108dab" />
 
 
 ### Plot Learning Curve:
 
-<img width="1113" height="513" alt="image" src="https://github.com/user-attachments/assets/0a464f3d-0fa9-4fc8-be37-127c211f9aa8" />
+<img width="860" height="577" alt="image" src="https://github.com/user-attachments/assets/dc95cc72-1099-443c-af97-26d4e5064908" />
 
 ### Episodes=20000:
 
